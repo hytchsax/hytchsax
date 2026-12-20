@@ -1,6 +1,8 @@
 # Hi, I'm Maicon Santos 👋
 
-### 🚀 DevOps & Cloud Engineer Trainee | From Infrastructure Roots to Cloud Automation
+### 🚀 Junior DevOps Engineer | From Infrastructure Roots to Cloud Automation
+
+📍 Based in St. Catharines, Ontario, Canada — open to remote roles in Canada or the United States, and hybrid roles in Toronto or the Niagara region.
 
 My enthusiasm for technology began back in 2003, building computer hardware, formatting systems, and configuring local area networks (LAN) for friends out of pure passion. This practical background led me to a professional infrastructure role in 2010, where I managed mobile servers, configured local gateways, and handled daily data synchronization for a large-scale government program in Brazil.
 
@@ -19,7 +21,7 @@ I am actively building projects and completing official training through the **A
       <ul>
         <li><b>Cloud Platform:</b> Amazon Web Services (AWS)</li>
         <li><b>Compute:</b> Amazon EC2 (t3 instances, SSH Key Pairs)</li>
-        <li><b>Infrastructure as Code (IaC):</b> AWS CloudFormation (Advanced), Terraform <i>(Learning)</i></li>
+        <li><b>Infrastructure as Code (IaC):</b> AWS CloudFormation, Terraform <i>(Learning)</i></li>
         <li><b>Containers & Orchestration:</b> Docker, Kubernetes (Amazon EKS)</li>
       </ul>
     </td>
@@ -49,9 +51,13 @@ I am actively building projects and completing official training through the **A
 
 ### 📂 Featured Projects
 
-#### 🌐 Static Website Deployment on AWS with Docker
-- **Description:** Built a custom Dockerfile to containerize a static HTML application retrieved via Git. Provisioned an Amazon EC2 (t3.micro) instance, configured secure SSH key pairs, opened firewall routing, and successfully deployed the containerized app in the AWS cloud.
-- **Tools used:** Docker, AWS EC2, Git, Linux.
+#### 🧪 [Ops Lab](https://github.com/hytchsax/ops-lab)
+- **Description:** Hands-on DevOps lab with a Python HTTP service (`/health` and `/ready` endpoints), unit tests, a non-root Docker image, a GitLab CI pipeline, a Helm chart, and an ArgoCD GitOps application manifest.
+- **Tools used:** Python, Docker, GitLab CI, Kubernetes, Helm, ArgoCD.
+
+#### 🌐 [Portfolio Website with Docker](https://github.com/hytchsax/projeto-1)
+- **Description:** Static portfolio website containerized with Docker and served by Nginx, with Docker Compose, a health check, and a GitHub Actions CI workflow that builds the image on every push to `main`. Also deployed to an Amazon EC2 (t3.micro) instance with secure SSH key pairs.
+- **Tools used:** Docker, Nginx, Docker Compose, GitHub Actions, AWS EC2, Git, Linux.
 
 ---
 
@@ -64,5 +70,4 @@ I am actively building projects and completing official training through the **A
 
 ### 📫 Connect with me
 
-[<img src="https://shields.io" />](https://www.linkedin.com/in/maiconhytchsantos/)
-
+- 💼 LinkedIn: [Maicon Hytch Santos](https://www.linkedin.com/in/maiconhytchsantos/)
