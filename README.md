@@ -64,7 +64,7 @@ I am actively building projects and completing official training through the **A
 ### 🗣️ Languages
 - **English:** Fluent
 - **Portuguese:** Native
-- **Spanish:** Intermediate
+- **Spanish:** Professional
 
 ---
 
