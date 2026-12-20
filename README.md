@@ -2,7 +2,7 @@
 
 ### 🚀 Junior DevOps Engineer | From Infrastructure Roots to Cloud Automation
 
-📍 Based in St. Catharines, Ontario, Canada — open to remote roles in Canada or the United States, and hybrid roles in Toronto or the Niagara region.
+📍 Based in St. Catharines, Ontario, Canada — open to remote roles in Canada, and hybrid roles in Toronto or the Niagara region.
 
 My enthusiasm for technology began back in 2003, building computer hardware, formatting systems, and configuring local area networks (LAN) for friends out of pure passion. This practical background led me to a professional infrastructure role in 2010, where I managed mobile servers, configured local gateways, and handled daily data synchronization for a large-scale government program in Brazil.
 
