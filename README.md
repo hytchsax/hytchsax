@@ -21,7 +21,7 @@ I am actively building projects and completing official training through the **A
       <ul>
         <li><b>Cloud Platform:</b> Amazon Web Services (AWS)</li>
         <li><b>Compute:</b> Amazon EC2 (t3 instances, SSH Key Pairs)</li>
-        <li><b>Infrastructure as Code (IaC):</b> AWS CloudFormation, Terraform <i>(Learning)</i></li>
+        <li><b>Infrastructure as Code (IaC):</b> AWS CloudFormation, Terraform</li>
         <li><b>Containers & Orchestration:</b> Docker, Kubernetes (Amazon EKS)</li>
       </ul>
     </td>
@@ -52,8 +52,8 @@ I am actively building projects and completing official training through the **A
 ### 📂 Featured Projects
 
 #### 🧪 [Ops Lab](https://github.com/hytchsax/ops-lab)
-- **Description:** Hands-on DevOps lab with a Python HTTP service (`/health` and `/ready` endpoints), unit tests, a non-root Docker image, a GitLab CI pipeline, a Helm chart, and an ArgoCD GitOps application manifest.
-- **Tools used:** Python, Docker, GitLab CI, Kubernetes, Helm, ArgoCD.
+- **Description:** Hands-on DevOps lab with a Python HTTP service (`/health` and `/ready` endpoints), unit tests, a non-root Docker image, a GitLab CI pipeline, a Helm chart, an ArgoCD GitOps application manifest, and a Terraform AWS lab (VPC, S3, IAM, EC2), locally validated.
+- **Tools used:** Python, Docker, GitLab CI, Kubernetes, Helm, ArgoCD, Terraform, AWS.
 
 #### 🌐 [Portfolio Website with Docker](https://github.com/hytchsax/projeto-1)
 - **Description:** Static portfolio website containerized with Docker and served by Nginx, with Docker Compose, a health check, and a GitHub Actions CI workflow that builds the image on every push to `main`. Also deployed to an Amazon EC2 (t3.micro) instance with secure SSH key pairs.
